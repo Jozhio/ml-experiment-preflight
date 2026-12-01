@@ -4,6 +4,7 @@
 [![Release](https://img.shields.io/badge/release-v0.1.0--preview-blue)](https://github.com/Jozhio/ml-experiment-preflight/releases/tag/v0.1.0)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 [![MIT License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![skills.sh](https://skills.sh/b/Jozhio/ml-experiment-preflight)](https://skills.sh/jozhio/ml-experiment-preflight/ml-experiment-preflight)
 
 [English](README.md) | **简体中文**
 
